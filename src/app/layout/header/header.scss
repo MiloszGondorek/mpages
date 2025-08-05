@@ -1,0 +1,22 @@
+a {
+  margin: auto 0;
+  color: #fff;
+  letter-spacing: 0.04em;
+}
+
+* {
+  transition: all 0.4s ease-in-out;
+}
+
+.side {
+  a {
+    color: #fff;
+    letter-spacing: 0.04em;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+    &:hover {
+      background-color: #313544;
+    }
+  }
+}

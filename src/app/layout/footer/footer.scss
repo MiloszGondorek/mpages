@@ -1,0 +1,18 @@
+p {
+  color: #505461;
+  font-size: 0.85rem !important;
+  letter-spacing: 1px;
+}
+
+.logoFooter {
+  @media screen and (min-width: 768px) {
+    top: 50%;
+    transform: translate(50%, -50%);
+    right: 0;
+  }
+  @media screen and (max-width: 768px) {
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%);
+  }
+}

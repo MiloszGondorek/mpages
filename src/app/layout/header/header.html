@@ -1,0 +1,36 @@
+<header class="absolute flex w-full h-20 z-10">
+ <ng-container *ngTemplateOutlet="navTemplate"></ng-container>
+</header>
+
+<header
+ class="-translate-y-[100%] mb-[-80px] sticky top-0 h-20 bg-[#0d0e12] py-2 z-50 flex  border-b-[1px] border-[#353842]"
+ [ngClass]="{'!translate-y-0': showHeader}">
+ <ng-container *ngTemplateOutlet="navTemplate"></ng-container>
+</header>
+
+<ng-template #navTemplate>
+ <div class="flex gap-40 md:justify-center mx-auto w-fit my-auto max-lg:gap-20 max-md:gap-0 max-md:w-[90%] relative">
+  <a href="#home" class="max-md:hidden">HOME</a>
+  <a href="#services" class="max-md:hidden">USŁUGI</a>
+  <img src="logo.svg" alt="" class="w-16">
+  <a href="#portfolio" class="max-md:hidden">PROJEKTY</a>
+  <a href="/cv.pdf" target="_blank" class="max-md:hidden">CV</a>
+
+  <img src="more.svg" alt=""
+   class="w-10 top-1/2 -translate-y-1/2 opacity-0 hidden max-md:opacity-100 max-md:block absolute right-0 cursor-pointer"
+   (click)="setShowSideHeader(true)">
+ </div>
+
+</ng-template>
+
+<div
+ class="fixed h-full w-full sm:max-w-[300px] right-0 bg-[#0d0e12] z-50 side translate-x-[100%] border-l-[1px] border-[#313544]"
+ [ngClass]="{'!translate-x-0': showSideHeader}">
+ <img src="close.svg" alt="" class="w-7 absolute top-10 right-10 cursor-pointer" (click)="setShowSideHeader(false)">
+ <div class="flex flex-col mt-28 w-full">
+  <a href="#home">HOME</a>
+  <a href="#services">USŁUGI</a>
+  <a href="#portfolio">PROJEKTY</a>
+  <a href="/cv.pdf" target="_blank">CV</a>
+ </div>
+</div>

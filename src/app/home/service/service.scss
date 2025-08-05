@@ -1,0 +1,24 @@
+.service_container {
+  background-color: #0d0e12;
+  &:hover {
+    border-color: #db9c12;
+    img {
+      transform: translateY(-101%);
+      opacity: 0;
+    }
+    h2 {
+      color: #db9c12;
+    }
+    .desc {
+      max-height: 300px;
+      opacity: 100%;
+    }
+    .more {
+      opacity: 0;
+      margin-bottom: -20px;
+    }
+  }
+}
+* {
+  transition: all 0.4s ease-in-out;
+}
